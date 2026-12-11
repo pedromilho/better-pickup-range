@@ -47,7 +47,7 @@ final class PickupPreview {
         shape[2] = Math.max(0, radius - 0.06f);
         playerRef.getPacketHandler().writeNoCache(new DisplayDebug(DebugShape.Disc,
             Matrix4dUtil.asFloatData(transform), PREVIEW_COLOR, PREVIEW_LIFETIME_SECONDS,
-            (byte) DebugUtils.FLAG_NO_WIREFRAME, shape, 0.9f));
+            (byte) DebugUtils.FLAG_NO_WIREFRAME, shape, 0.9f, null));
         previewCenter = new Vector3d(position);
         previewRadius = radius;
         previewStarted = now;
