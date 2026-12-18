@@ -1,10 +1,10 @@
 {
   "Group": "Pedro",
   "Name": "Better Pickup Range",
-  "Version": "0.6.9",
+  "Version": "0.6.10",
   "Description": "Personal pickup range with a live third-person preview.",
   "Authors": [{ "Name": "mil" }],
   "Main": "br.pedro.pickuprange.PickupRangePlugin",
-  "ServerVersion": "=0.8.2",
+  "ServerVersion": "=0.8.3",
   "IncludesAssetPack": true
 }
